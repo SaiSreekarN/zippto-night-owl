@@ -1,0 +1,10 @@
+issue,raw_rows_affected,rows_at_fix_stage,rows_before,rows_after,fix
+Exact duplicates,1133,1133,340249,339116,Removed completely identical rows
+Non-identical duplicate orders,2569,2569,339116,336547,"Normalized city and timestamp representations, verified matching business fields, and retained one record per order ID"
+Inconsistent city names,102359,102281,339116,339116,Standardized 13 city spellings into 4 canonical cities using the validated stores reference
+UTC timestamps,102224,102044,339116,339116,Converted UTC timestamps to IST; localized app timestamps to IST
+Test orders,917,900,336547,335647,Excluded internal test transactions
+Negative refund transactions,10128,10005,335647,335647,Preserved refund transactions as financial adjustments without counting them as deliveries
+Cancelled orders,8793,8661,335647,335647,Retained separately from delivered-order KPIs
+Missing promotion codes,280899,277075,335647,335647,Preserved missing values; no promo code imputation
+Missing delivery duration,18921,18666,335647,335647,Validated zero missing delivery times among delivered orders

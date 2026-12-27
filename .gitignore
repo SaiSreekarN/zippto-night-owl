@@ -1,0 +1,19 @@
+# Python virtual environment
+/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Sensitive configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Raw and intermediate datasets
+/data/raw/
+/data/cleaned/
+*.zip
